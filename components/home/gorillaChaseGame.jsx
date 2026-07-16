@@ -500,7 +500,7 @@ export default function GorillaChaseGame() {
                       letterSpacing: "-0.03em",
                     }}
                   >
-                    VAHŞİ AŞK
+                    GOgRİL
                   </h2>
                   <p className="text-rose-300/70 font-sans mt-2 text-sm sm:text-base leading-relaxed max-w-xs">
                     Gorilden kaç! Yön tuşları veya joystick ile prensesi kurtar.
